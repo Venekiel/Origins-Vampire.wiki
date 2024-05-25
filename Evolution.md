@@ -1,13 +1,13 @@
 # Vampire Lord
 
-## Description :
+## Description
 
 Vampires can evolve into Vampire Lords after drinking the blood that the Ender Dragon drops on death.
 Beware that the evolution process will incapacitate you for a brief amount of time.
 
 
 
-## Technical details :
+## Technical details
 
 [data/origins_vampire/powers/blood/drink/ender_dragon.json](https://github.com/Venekiel/Origins-Vampire/blob/latest/data/origins_vampire/powers/blood/drink/ender_dragon.json) defines what happens when you drink the blood of the Ender Dragon.
 
